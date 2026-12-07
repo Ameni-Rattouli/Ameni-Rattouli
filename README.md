@@ -25,15 +25,6 @@ I am particularly interested in Artificial Intelligence, Generative AI, Large La
 
 ---
 
-## 💼 PROFESSIONAL EXPERIENCE
-
-| 🏢 | **SEBN — Data Scientist Intern**<br>`February 2025 – May 2025`<br>Data preparation, processing and ETL workflows.<br>SQL Server data warehousing.<br>Machine Learning and predictive analysis.<br>Django, Angular and Power BI. |
-| --- | --- |
-| 🏦 | **STB — Data Scientist Intern**<br>`June 2025 – July 2025`<br>Exploratory data analysis.<br>Machine Learning and K-Means clustering.<br>Python-based financial data analysis.<br>Dataiku and Streamlit dashboards. |
-| 📊 | **STB — Data Analyst Intern**<br>`July 2024 – September 2024`<br>Data collection and preprocessing.<br>Exploratory data analysis.<br>Data interpretation and reporting. |
-
----
-
 ## 🎓 EDUCATION
 
 ![Master's degree](https://img.shields.io/badge/MASTER-Data%20Science%20%26%20Software%20Development-245B85?style=for-the-badge)
