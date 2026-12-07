@@ -14,17 +14,27 @@ I am interested in building intelligent applications and data-driven solutions, 
 - Data Engineering & Big Data
 - Software Development
 
+
 ### 🛠️ Technical Skills
 
-**Programming:** Python, Java, SQL
+**Programming Languages:** Python, Java, SQL, HTML5, CSS3, JavaScript, C#
 
-**AI & Data:** Machine Learning, Deep Learning, NLP, RAG
+**AI & Data Science:** Machine Learning, Deep Learning, Natural Language Processing (NLP), Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents
 
-**Frameworks:** FastAPI, Django, Angular
+**Frameworks & Development:** FastAPI, Django, Angular, ASP.NET, Streamlit
 
-**Databases:** SQL Server, MongoDB
+**Databases:** Microsoft SQL Server, SSMS, MongoDB, MySQL
 
-**Data & BI:** Power BI, Talend, SSIS
+**Data Engineering & ETL:** Talend, SSIS, ETL Pipelines, Data Warehousing
+
+**Business Intelligence & Analytics:** Power BI, Data Visualization, Dashboard Development, DAX
+
+**Big Data:** Apache Spark, PySpark
+
+**Tools & Environments:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab
+
+**Methodologies:** Agile, Scrum, Kimball Dimensional Modeling
+
 
 ### 🚀 Featured Projects
 
