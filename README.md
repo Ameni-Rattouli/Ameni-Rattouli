@@ -1,154 +1,267 @@
-<div align="center">
+&#x20;\<div align="left">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1F1F1F,100:3F3F46&height=260&section=header&text=Ameni%20Rattouli&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Generative%20AI%20%C2%B7%20Software%20Development&descSize=22&descAlignY=60" width="100%" alt="Ameni Rattouli"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:087EAD,100:8B5CF6&height=200&section=header&text=AMENI%20RATTOULI&fontSize=48&fontColor=FFFFFF&fontAlign=left&fontAlignY=40&animation=fadeIn&desc=DATA%20SCIENCE%20%7C%20GENERATIVE%20AI%20%7C%20SOFTWARE%20DEVELOPMENT&descAlign=left&descAlignY=65&descSize=13](https://capsule-render.vercel.app/api?type=waving\&color=0:071426,45:087EAD,100:8B5CF6\&height=200\&section=header\&text=AMENI%20RATTOULI\&fontSize=48\&fontColor=FFFFFF\&fontAlign=left\&fontAlignY=40\&animation=fadeIn\&desc=DATA%20SCIENCE%20%7C%20GENERATIVE%20AI%20%7C%20SOFTWARE%20DEVELOPMENT\&descAlign=left\&descAlignY=65\&descSize=13)"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=2600&pause=1000&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=70&lines=Turning+data+into+decisions;Building+intelligent+systems+with+LLMs+%26+RAG;From+raw+data+to+production-ready+solutions;Master%27s+student+in+Data+Science+%26+Software+Development" alt="Animated titles"/>
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=00D4FF&width=700&lines=Hello%2C+welcome+to+my+digital+space!;Exploring+Artificial+Intelligence;Building+with+LLMs+and+RAG;Turning+Data+into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=2500\&pause=800\&color=00D4FF\&width=700\&lines=Hello%2C+welcome+to+my+digital+space!;Exploring+Artificial+Intelligence;Building+with+LLMs+and+RAG;Turning+Data+into+Intelligent+Solutions)" alt="Typing animation"/>
+\</a>
 
-<br/><br/>
+\<br/>
 
-<a href="https://github.com/Ameni-Rattouli"><img src="https://img.shields.io/badge/GitHub-Ameni--Rattouli-0A0A0A?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub"/></a>
-<a href="mailto:ameniratouli33@gmail.com"><img src="https://img.shields.io/badge/Email-ameniratouli33%40gmail.com-0A0A0A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Open%20to-Opportunities-B8962E?style=for-the-badge" alt="Open to opportunities"/>
+\<img src="[https://img.shields.io/badge/BASED_IN-TUNISIA-087EAD?style=flat-square](https://img.shields.io/badge/BASED_IN-TUNISIA-087EAD?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/FOCUS-DATA\_%26_AI-00D4FF?style=flat-square](https://img.shields.io/badge/FOCUS-DATA_%26_AI-00D4FF?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/OPEN_TO-LEARNING-8B5CF6?style=flat-square](https://img.shields.io/badge/OPEN_TO-LEARNING-8B5CF6?style=flat-square)"/>
 
-<br/><br/>
+\</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=2000&pause=60000&repeat=false&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=70&lines=What+I+Do" alt="What I Do"/>
+---
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>🧠 Machine Learning</h3>Predictive modelling, clustering, deep learning and NLP.</td>
-<td width="50%" valign="top"><h3>🤖 Generative AI</h3>LLM applications, RAG pipelines, AI agents and prompt engineering.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>📊 Business Intelligence</h3>ETL, data warehousing and interactive dashboards.</td>
-<td width="50%" valign="top"><h3>🌐 Software Development</h3>REST APIs and full-stack web applications.</td>
-</tr>
-</table>
+\<table>
+\<tr>
+\<td width="62%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=3" width="100%" alt="divider"/>
+## ✦ 01 — ABOUT ME
 
-<br/>
+### Hello, I'm Ameni Rattouli.
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=2000&pause=60000&repeat=false&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=70&lines=Tech+Stack" alt="Tech Stack"/>
+I'm a Master's student in **Data Science and Software Development** at ESEN, Tunisia.
 
-<h3>💻 Languages &amp; Frameworks</h3>
+I am passionate about Artificial Intelligence, Data Science and software engineering.
 
-<img src="https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Java-0A0A0A?style=for-the-badge&logo=openjdk&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/SQL-0A0A0A?style=for-the-badge&logo=mysql&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/.NET-0A0A0A?style=for-the-badge&logo=dotnet&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Django-0A0A0A?style=for-the-badge&logo=django&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/FastAPI-0A0A0A?style=for-the-badge&logo=fastapi&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Angular-0A0A0A?style=for-the-badge&logo=angular&logoColor=D4AF37"/>
+I enjoy exploring emerging technologies and creating intelligent applications that transform ideas into practical solutions.
 
-<h3>🧠 Data Science &amp; Machine Learning</h3>
+**My interests:**
 
-<img src="https://img.shields.io/badge/Machine%20Learning-0A0A0A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-0A0A0A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-0A0A0A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Mining-0A0A0A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Predictive%20Analytics-0A0A0A?style=for-the-badge"/>
+- Artificial Intelligence & Machine Learning
+- Generative AI, LLMs & RAG
+- AI Agents & NLP
+- Data Engineering & Business Intelligence
+- Software Development
 
-<h3>🤖 Generative AI</h3>
+\<a href="mailto\:ameniratouli33\@gmail.com">
+\<img src="[https://img.shields.io/badge/CONTACT_ME-00D4FF?style=for-the-badge&logo=gmail&logoColor=071426](https://img.shields.io/badge/CONTACT_ME-00D4FF?style=for-the-badge\&logo=gmail\&logoColor=071426)"/>
+\</a>
 
-<img src="https://img.shields.io/badge/LLMs-B8962E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-B8962E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-B8962E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-B8962E?style=for-the-badge"/>
+\</td>
+\<td width="38%" valign="middle">
 
-<h3>📊 BI &amp; Data Engineering</h3>
+\<img src="assets/ameni-about-illustration.png" width="100%" alt="Ameni illustrated avatar"/>
 
-<img src="https://img.shields.io/badge/Power%20BI-0A0A0A?style=for-the-badge&logo=powerbi&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Talend-0A0A0A?style=for-the-badge&logo=talend&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/SQL%20Server-0A0A0A?style=for-the-badge&logo=microsoftsqlserver&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/SSIS-0A0A0A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ETL-0A0A0A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Warehousing-0A0A0A?style=for-the-badge"/>
+\</td>
+\</tr>
+\</table>
 
-<h3>🗄️ Databases</h3>
+---
 
-<img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=for-the-badge&logo=mongodb&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/MySQL-0A0A0A?style=for-the-badge&logo=mysql&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/PostgreSQL-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=D4AF37"/>
+## ◈ 02 — EDUCATION
 
-<h3>🛠️ Tools</h3>
+\<table>
+\<tr>
+\<td width="8%">🎓\</td>
+\<td>
 
-<img src="https://img.shields.io/badge/Spark-0A0A0A?style=for-the-badge&logo=apachespark&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Git-0A0A0A?style=for-the-badge&logo=git&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/VS%20Code-0A0A0A?style=for-the-badge&logo=visualstudiocode&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Visual%20Studio-0A0A0A?style=for-the-badge&logo=visualstudio&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Jupyter-0A0A0A?style=for-the-badge&logo=jupyter&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Google%20Colab-0A0A0A?style=for-the-badge&logo=googlecolab&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Dataiku-0A0A0A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-0A0A0A?style=for-the-badge&logo=streamlit&logoColor=D4AF37"/>
+**MASTER'S DEGREE**
 
-<br/><br/>
+Data Science & Software Development
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=3" width="100%" alt="divider"/>
+École Supérieure d'Économie Numérique — ESEN
 
-<br/>
+2025 – Present
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=2000&pause=60000&repeat=false&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=70&lines=Education" alt="Education"/>
+\</td>
+\</tr>
+\<tr>
+\<td>🏆\</td>
+\<td>
 
-<table>
-<tr>
-<td><h3>🎓 Master's in Data Science &amp; Software Development</h3><b>ESEN — Higher School of Digital Economy</b> · <i>2025 – Present</i></td>
-</tr>
-<tr>
-<td><h3>🏆 Bachelor's in Management Information Systems</h3>Specialization: Business Intelligence · <b>Très Bien</b> honors<br/><b>ESEN — Higher School of Digital Economy</b> · <i>2022 – 2025</i></td>
-</tr>
-</table>
+**BACHELOR'S DEGREE**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=3" width="100%" alt="divider"/>
+Management Information Systems
 
-<br/>
+Specialization: Business Intelligence
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=2000&pause=60000&repeat=false&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=70&lines=Certifications" alt="Certifications"/>
+ESEN · 2022 – 2025
 
-<br/>
+Graduated with **Très Bien**
 
-<img src="https://img.shields.io/badge/NVIDIA-LLM%20Prompt%20Engineering-0A0A0A?style=for-the-badge&labelColor=B8962E&logo=nvidia&logoColor=white"/>
-<img src="https://img.shields.io/badge/365%20Data%20Science-AI%20Agents%20in%20Practice-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/PMI-Prompt%20Engineering-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/TYB%20Academy-Generative%20AI%20%26%20Automation-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/UVT-Artificial%20Intelligence-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/TensorFlow-Convolutional%20Neural%20Networks-0A0A0A?style=for-the-badge&labelColor=B8962E&logo=tensorflow&logoColor=white"/>
+\</td>
+\</tr>
+\</table>
 
-<br/><br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=3" width="100%" alt="divider"/>
+## ◈ 03 — TECHNOLOGY UNIVERSE
 
-<br/>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=2000&pause=60000&repeat=false&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=70&lines=Leadership+%26+Community" alt="Leadership and Community"/>
+### 💻 Programming
 
-<br/>
+\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=python,java,js,ts,html,css\&theme=dark)"/>
 
-<img src="https://img.shields.io/badge/ESEN-Ambassadors-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/ESEN-Open%20Day-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/ESENet-Member-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/Start--up-Nation-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/ELITE-Program-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
-<img src="https://img.shields.io/badge/Joker-Club-0A0A0A?style=for-the-badge&labelColor=B8962E"/>
+### 🧠 AI & Machine Learning
 
-<br/><br/>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch\&theme=dark)"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:D4AF37,100:0A0A0A&height=3" width="100%" alt="divider"/>
+- Machine Learning
+- Deep Learning
+- NLP
+- Computer Vision
+- Generative AI
+- LLMs & RAG
+- AI Agents
 
-<br/>
+\</td>
+\<td width="50%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=2000&pause=60000&repeat=false&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=70&lines=Contact+Me" alt="Contact Me"/>
+### 📊 Data & BI
 
-<h2><a href="mailto:ameniratouli33@gmail.com">ameniratouli33@gmail.com</a></h2>
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb\&theme=dark)"/>
 
-<a href="mailto:ameniratouli33@gmail.com"><img src="https://img.shields.io/badge/Send%20me%20an%20email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Send me an email"/></a>
-<a href="https://github.com/Ameni-Rattouli?tab=followers"><img src="https://img.shields.io/badge/Follow%20me%20on%20GitHub-B8962E?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
+- SQL Server
+- Talend & SSIS
+- Power BI
+- Data Warehousing
+- ETL & Data Analytics
+- Apache Spark
 
-<br/><br/>
+### ⚙️ Frameworks & Tools
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1200&color=D4AF37&background=0A0A0AFF&center=true&vCenter=true&width=900&height=60&lines=LEARN+%C2%B7+CREATE+%C2%B7+INNOVATE+%C2%B7+GROW;Turning+data+into+insights+and+knowledge+into+innovation" alt="Tagline"/>
+\<img src="[https://skillicons.dev/icons?i=django,fastapi,angular,spring,streamlit,git,github,vscode,docker&theme=dark](https://skillicons.dev/icons?i=django,fastapi,angular,spring,streamlit,git,github,vscode,docker\&theme=dark)"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1F1F1F,100:3F3F46&height=130&section=footer" width="100%" alt="Footer"/>
+\</td>
+\</tr>
+\</table>
 
-</div>
+---
+
+## ◈ 04 — SELECTED PROJECTS
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🔐 PRIVACHECK
+
+**AI-powered GDPR Audit Assistant**
+
+An intelligent application for privacy policy analysis and GDPR compliance assessment.
+
+`Python` `RAG` `NLP` `AI`
+
+\<a href="[https://github.com/Ameni678/PRIVACHECK-RGPD-Audit](https://github.com/Ameni678/PRIVACHECK-RGPD-Audit)">↗ Explore project\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🛣️ ROADGUARD
+
+**Intelligent Road Damage Detection**
+
+A Python application for visual road condition classification.
+
+`Python` `Computer Vision` `Deep Learning`
+
+\<a href="[https://github.com/Ameni-Rattouli/ROADGUARD_App](https://github.com/Ameni-Rattouli/ROADGUARD_App)">↗ Explore project\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📊 SALES PERFORMANCE
+
+**Business Intelligence & Data Analytics**
+
+A BI project focused on ETL processes, data warehousing and sales analysis.
+
+`Talend` `SQL Server` `Power BI`
+
+\<a href="[https://github.com/Ameni-Rattouli/Sales-Performance-Business-Intelligence](https://github.com/Ameni-Rattouli/Sales-Performance-Business-Intelligence)">↗ Explore project\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🏦 LOAN ELIGIBILITY
+
+**SOAP Web Service Application**
+
+A Java-based service for loan eligibility processing.
+
+`Java` `SOAP` `Spring Boot` `JUnit`
+
+\<a href="[https://github.com/Ameni-Rattouli/Loan-Eligibility-SOAP-WS](https://github.com/Ameni-Rattouli/Loan-Eligibility-SOAP-WS)">↗ Explore project\</a>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## ◈ 05 — CERTIFICATIONS
+
+| Certification                           | Organization     |
+| --------------------------------------- | ---------------- |
+| LLM Prompt Engineering                  | NVIDIA           |
+| AI Agents in Practice                   | 365 Data Science |
+| CNN with TensorFlow in Python           | 365 Data Science |
+| Prompt Engineering for Project Managers | PMI              |
+| Generative AI Automation                | TYB              |
+| Artificial Intelligence                 | UVT              |
+
+---
+
+## ◈ 06 — GITHUB ANALYTICS
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ameni-Rattouli&bg_color=071426&color=00D4FF&line=087EAD&point=8B5CF6&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ameni-Rattouli\&bg_color=071426\&color=00D4FF\&line=087EAD\&point=8B5CF6\&area=true\&hide_border=true)"/>
+
+\<table>
+\<tr>
+\<td width="50%">
+
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api?username=Ameni-Rattouli&show_icons=true&hide_border=true&bg_color=071426&title_color=00D4FF&icon_color=8B5CF6&text_color=DCEBFF](https://github-readme-stats.vercel.app/api?username=Ameni-Rattouli\&show_icons=true\&hide_border=true\&bg_color=071426\&title_color=00D4FF\&icon_color=8B5CF6\&text_color=DCEBFF)"/>
+
+\</td>
+\<td width="50%">
+
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ameni-Rattouli&layout=compact&hide_border=true&bg_color=071426&title_color=00D4FF&text_color=DCEBFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Ameni-Rattouli\&layout=compact\&hide_border=true\&bg_color=071426\&title_color=00D4FF\&text_color=DCEBFF)"/>
+
+\</td>
+\</tr>
+\</table>
+
+\<img width="100%" src="[https://streak-stats.demolab.com?user=Ameni-Rattouli&background=071426&ring=00D4FF&fire=8B5CF6&currStreakLabel=00D4FF&sideLabels=DCEBFF&hide_border=true](https://streak-stats.demolab.com?user=Ameni-Rattouli\&background=071426\&ring=00D4FF\&fire=8B5CF6\&currStreakLabel=00D4FF\&sideLabels=DCEBFF\&hide_border=true)"/>
+
+---
+
+## ◈ 07 — CURRENTLY EXPLORING
+
+\<table>
+\<tr>
+\<td align="left">
+
+🔹 Advanced Retrieval-Augmented Generation
+
+🔹 Large Language Model Applications
+
+🔹 Agentic AI & Intelligent Workflows
+
+🔹 Big Data & Distributed Computing
+
+🔹 AI-powered Software Applications
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## ◈ 08 — LET'S CONNECT
+
+**Have an interesting idea or want to discuss Data Science and AI?**
+
+\<a href="mailto\:ameniratouli33\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL_ME-00D4FF?style=for-the-badge&logo=gmail&logoColor=071426](https://img.shields.io/badge/EMAIL_ME-00D4FF?style=for-the-badge\&logo=gmail\&logoColor=071426)"/> \</a> \<a href="[https://github.com/Ameni-Rattouli](https://github.com/Ameni-Rattouli)"> \<img src="[https://img.shields.io/badge/GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:087EAD,100:071426&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:8B5CF6,50:087EAD,100:071426\&height=120\&section=footer)"/>
+
