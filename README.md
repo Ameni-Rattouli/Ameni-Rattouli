@@ -99,13 +99,7 @@ Higher School of Digital Economy (ESEN)
 
 ![](https://img.shields.io/badge/🎯-ESEN%20Ambassadors-287DB5?style=flat-square) ![](https://img.shields.io/badge/🎓-ESEN%20Open%20Day-3989BB?style=flat-square) ![](https://img.shields.io/badge/🤝-ESENet-287DB5?style=flat-square) ![](https://img.shields.io/badge/🚀-Start--up%20Nation-3989BB?style=flat-square) ![](https://img.shields.io/badge/⭐-ELITE-287DB5?style=flat-square) ![](https://img.shields.io/badge/📱-Joker-3989BB?style=flat-square)
 
----
 
-## 📈 GITHUB ANALYTICS
-
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Ameni-Rattouli&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=245B85&icon_color=3989BB&text_color=40566D&rank_icon=github) ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ameni-Rattouli&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=245B85&text_color=40566D)
-
-![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ameni-Rattouli&bg_color=FFFFFF&color=245B85&line=3989BB&point=245B85&area=true&hide_border=true)
 
 ---
 
