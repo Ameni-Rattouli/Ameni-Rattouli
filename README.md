@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FAF7F2,50:E9DDCF,100:D7C2AA&height=180&section=header&text=AMENI%20RATTOULI&fontSize=46&fontColor=594638&fontAlign=left&fontAlignY=40&animation=fadeIn&desc=DATA%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20DEVELOPMENT&descAlign=left&descAlignY=65&descSize=12" width="100%" alt="Ameni Rattouli"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=19&duration=2500&pause=900&color=8C715B&width=700&lines=Hi%2C+my+name+is+Ameni+Rattouli+%E2%9C%A8;Data+Science+%26+Software+Development;Exploring+Artificial+Intelligence;Interested+in+Generative+AI+and+LLMs;Learning.+Creating.+Innovating." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=19&duration=2500&pause=900&color=8C715B&width=700&lines=Hi%2C+my+name+is+Ameni+Rattouli.;Data+Science+%26+Software+Development;Exploring+Artificial+Intelligence;Interested+in+Generative+AI+and+LLMs;Learning.+Creating.+Innovating." alt="Animated introduction"/>
 
 <img src="https://img.shields.io/badge/LOCATION-TUNISIA-C8B49C?style=flat-square&labelColor=594638"/>
 <img src="https://img.shields.io/badge/FOCUS-DATA%20%26%20AI-DCCBB8?style=flat-square&labelColor=594638"/>
@@ -14,14 +14,16 @@
 
 <table>
 <tr>
-<td width="15%" align="center" valign="middle">
+<td width="16%" align="center" valign="middle">
 
 # 👩🏻‍💻
 
-</td>
-<td width="85%" valign="middle">
+<sub>Hi there!</sub>
 
-## 01 — ABOUT ME
+</td>
+<td width="84%" valign="middle">
+
+<h2>01 — ABOUT ME</h2>
 
 ### Hi! I'm Ameni Rattouli.
 
@@ -48,11 +50,11 @@ I enjoy discovering new technologies, solving problems and transforming ideas in
 
 ---
 
-## 02 — EDUCATION JOURNEY
+## 02 — MY EDUCATION JOURNEY
 
 <table>
 <tr>
-<td width="8%" align="center" valign="top">
+<td width="9%" align="center" valign="top">
 
 <font color="#A88F78">●</font>
 
@@ -67,11 +69,11 @@ I enjoy discovering new technologies, solving problems and transforming ideas in
 </td>
 <td valign="top">
 
-**2022 — 2025**
+<sub>FIRST STEP · 2022 — 2025</sub>
 
 ### Bachelor's Degree
 
-Management Information Systems
+**Management Information Systems**
 
 Specialization: Business Intelligence
 
@@ -81,25 +83,25 @@ Specialization: Business Intelligence
 
 <br/>
 
-**2025 — PRESENT**
+<sub>SECOND STEP · 2025 — PRESENT</sub>
 
 ### Master's Degree
 
-Data Science & Software Development
+**Data Science & Software Development**
 
 École Supérieure d'Économie Numérique (ESEN)
 
-🎓 Continuing my academic journey
+🎓 Expanding my knowledge in data science and intelligent technologies
 
 <br/>
 
-**THE FUTURE**
+<sub>NEXT CHAPTER · THE FUTURE</sub>
 
 ### Future Vision
 
-**Innovation · Artificial Intelligence · Growth**
+**Artificial Intelligence · Innovation · Growth**
 
-Continuously developing my knowledge, exploring emerging technologies and building intelligent solutions.
+Exploring emerging technologies, strengthening my skills and creating meaningful solutions.
 
 ✨ Always learning. Always moving forward.
 
@@ -115,11 +117,11 @@ Continuously developing my knowledge, exploring emerging technologies and buildi
 <tr>
 <td width="50%" valign="top">
 
-### Programming Languages
+### 01. Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=light" alt="Programming languages"/>
 
-### AI & Machine Learning
+### 02. AI & Machine Learning
 
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch&theme=light" alt="AI technologies"/>
 
@@ -133,7 +135,7 @@ Continuously developing my knowledge, exploring emerging technologies and buildi
 </td>
 <td width="50%" valign="top">
 
-### Data & Databases
+### 03. Data & Databases
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=light" alt="Databases"/>
 
@@ -143,7 +145,7 @@ Continuously developing my knowledge, exploring emerging technologies and buildi
 - ETL & Data Warehousing
 - Apache Spark
 
-### Frameworks & Tools
+### 04. Frameworks & Tools
 
 <img src="https://skillicons.dev/icons?i=django,fastapi,angular,streamlit,git,github,vscode,docker&theme=light" alt="Frameworks and tools"/>
 
@@ -159,14 +161,14 @@ Continuously developing my knowledge, exploring emerging technologies and buildi
 <tr>
 <td width="50%" valign="top">
 
-**01 · Generative AI**
+### ✦ Generative AI
 
 Exploring the capabilities and applications of Large Language Models.
 
 </td>
 <td width="50%" valign="top">
 
-**02 · Advanced RAG**
+### ✦ Advanced RAG
 
 Discovering retrieval strategies and knowledge-grounded AI systems.
 
@@ -175,14 +177,14 @@ Discovering retrieval strategies and knowledge-grounded AI systems.
 <tr>
 <td width="50%" valign="top">
 
-**03 · AI Agents**
+### ✦ AI Agents
 
 Learning about agentic systems and intelligent workflows.
 
 </td>
 <td width="50%" valign="top">
 
-**04 · Innovation**
+### ✦ Innovation
 
 Experimenting with emerging technologies and new ideas.
 
@@ -194,14 +196,32 @@ Experimenting with emerging technologies and new ideas.
 
 ## 05 — CERTIFICATIONS & CONTINUOUS LEARNING
 
-| Organization | Certification |
-|---|---|
-| NVIDIA | LLM Prompt Engineering |
-| 365 Data Science | AI Agents in Practice |
-| TensorFlow | Convolutional Neural Networks in Python |
-| PMI | Prompt Engineering for Project Managers |
-| TYB | Generative AI Automation |
-| UVT | Artificial Intelligence |
+<table>
+<tr>
+<td width="30%">**NVIDIA**</td>
+<td>LLM Prompt Engineering</td>
+</tr>
+<tr>
+<td>**365 Data Science**</td>
+<td>AI Agents in Practice</td>
+</tr>
+<tr>
+<td>**TensorFlow**</td>
+<td>Convolutional Neural Networks in Python</td>
+</tr>
+<tr>
+<td>**PMI**</td>
+<td>Prompt Engineering for Project Managers</td>
+</tr>
+<tr>
+<td>**TYB**</td>
+<td>Generative AI Automation</td>
+</tr>
+<tr>
+<td>**UVT**</td>
+<td>Artificial Intelligence</td>
+</tr>
+</table>
 
 ---
 
@@ -209,21 +229,27 @@ Experimenting with emerging technologies and new ideas.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=22&duration=2500&pause=1000&color=80664F&center=true&vCenter=true&width=600&lines=Let's+connect+and+share+ideas!;Always+open+to+learning+and+collaboration.;Thank+you+for+visiting+my+profile!" alt="Animated contact message"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=21&duration=2600&pause=900&color=80664F&center=true&vCenter=true&width=650&lines=Let's+connect+and+share+ideas!;Let's+learn+and+grow+together.;Thanks+for+visiting+my+profile!" alt="Animated contact message"/>
 
 <table>
 <tr>
 <td align="center" width="600">
 
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 
-### 🤎 Get in touch
+### 🤎 GET IN TOUCH
 
-📧 **Email:** ameniratouli33@gmail.com
+📧 **Email**
 
-💻 **GitHub:** [Ameni-Rattouli](https://github.com/Ameni-Rattouli)
+**ameniratouli33@gmail.com**
 
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+<br/>
+
+💻 **GitHub**
+
+[Ameni-Rattouli](https://github.com/Ameni-Rattouli)
+
+<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 
 </td>
 </tr>
