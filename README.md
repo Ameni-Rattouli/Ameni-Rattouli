@@ -1,206 +1,182 @@
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:183B63,100:4F9CCB&height=190&section=header&text=Ameni%20Rattouli&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%7C%20Artificial%20Intelligence%20%7C%20Software%20Development&descSize=15&descAlignY=58" width="100%" alt="Ameni Rattouli profile banner"/>
-</p>
+&#x20;\<div align="center">
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=3478B9&center=true&vCenter=true&width=650&lines=Turning+Data+into+Meaningful+Insights;Exploring+Artificial+Intelligence+%26+LLMs;Building+Intelligent+Data-Driven+Applications;Learning%2C+Building+and+Innovating" alt="Animated introduction"/>
-</h3>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:163A5F,50:286B9E,100:77B5D9&height=190&section=header&text=Ameni%20Rattouli&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:163A5F,50:286B9E,100:77B5D9\&height=190\&section=header\&text=Ameni%20Rattouli\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn)" width="100%" alt="Ameni Rattouli"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ameni-rattouli-168b07278/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Ameni-Rattouli">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<h3>DATA SCIENCE & ARTIFICIAL INTELLIGENCE\</h3>
+
+\<p>Machine Learning · Generative AI · Business Intelligence · Data Engineering\</p>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3000&pause=1200&color=3478B9&center=true&vCenter=true&width=650&lines=Transforming+Data+into+Meaningful+Insights;Exploring+Artificial+Intelligence+%26+LLMs;Developing+Data-Driven+Solutions;Continuous+Learning+%7C+Innovation+%7C+Growth](https://readme-typing-svg.demolab.com?font=Inter\&weight=500\&size=17\&duration=3000\&pause=1200\&color=3478B9\&center=true\&vCenter=true\&width=650\&lines=Transforming+Data+into+Meaningful+Insights;Exploring+Artificial+Intelligence+%26+LLMs;Developing+Data-Driven+Solutions;Continuous+Learning+%7C+Innovation+%7C+Growth)" alt="Professional animated introduction"/>
+
+\<p> \<a href="[https://github.com/Ameni-Rattouli](https://github.com/Ameni-Rattouli)"> \<img src="[https://img.shields.io/badge/GitHub-Ameni--Rattouli-183B56?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Ameni--Rattouli-183B56?style=flat-square\&logo=github\&logoColor=white)"/> \</a> \<img src="[https://img.shields.io/badge/Location-Tunisia-3478B9?style=flat-square](https://img.shields.io/badge/Location-Tunisia-3478B9?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Field-Data%20%26%20AI-3478B9?style=flat-square](https://img.shields.io/badge/Field-Data%20%26%20AI-3478B9?style=flat-square)"/> \</p>
+
+\</div>
 
 ---
 
-## ABOUT ME
+## 👩‍💻 ABOUT ME
 
-Hello! I'm **Ameni Rattouli**, a Master's student in **Data Science and Software Development** at the Higher School of Digital Economy (ESEN), Manouba, Tunisia.
+I am a **Master's student in Data Science and Software Development** at the Higher School of Digital Economy (ESEN), Manouba, Tunisia.
 
-I am interested in designing and developing intelligent applications that combine data, artificial intelligence and software engineering.
+I hold a Bachelor's degree in **Management Information Systems, specializing in Business Intelligence**, graduated with *Très Bien* honors.
 
-My academic background in Business Intelligence and my current studies in Data Science have allowed me to explore different stages of the data lifecycle, from data integration and analysis to machine learning and intelligent application development.
+My academic background and internship experiences have enabled me to develop technical knowledge in data analysis, business intelligence, data engineering, machine learning and software development.
 
-**Areas I am particularly interested in:**
+I am particularly interested in Artificial Intelligence and its applications, especially Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) and intelligent automation.
 
-- Artificial Intelligence & Machine Learning
-- Generative AI and Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Natural Language Processing (NLP)
-- AI Agents and intelligent automation
-- Data Engineering and Big Data
-- Business Intelligence and Data Analytics
-- Software Development
-
-I enjoy exploring new technologies, working on practical projects and continuously developing my technical knowledge.
+I aim to continuously strengthen my technical skills and contribute to innovative, data-driven solutions.
 
 ---
 
-## TECHNICAL SKILLS
+## 💼 PROFESSIONAL EXPERIENCE
 
-**Programming Languages**
+**SEBN — Data Scientist Intern**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,cs,html,css&theme=light" alt="Programming languages"/>
-</p>
+*February 2025 – May 2025*
 
-**Artificial Intelligence & Data Science**
+- Data preparation, processing and integration using ETL workflows.
+- Design and implementation of a SQL Server data warehouse.
+- Development of data-driven applications using Django and Angular.
+- Implementation of a RAG-based chatbot.
+- Development of interactive dashboards using Power BI.
 
-`Machine Learning` · `Deep Learning` · `NLP` · `LLMs` · `RAG` · `AI Agents` · `Predictive Analytics`
+**STB — Data Scientist Intern**
 
-**Frameworks & Development**
+*June 2025 – July 2025*
 
-<p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,angular,dotnet,streamlit&theme=light" alt="Development frameworks"/>
-</p>
+- Data preparation and exploratory analysis.
+- Application of Machine Learning techniques, including K-Means clustering.
+- Analysis of suspicious financial transactions using Python.
+- Development of analytical dashboards using Dataiku and Streamlit.
 
-**Databases & Data Engineering**
+**STB — Data Analyst Intern**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=light" alt="Databases"/>
-</p>
+*July 2024 – September 2024*
 
-`Microsoft SQL Server` · `SSMS` · `SSIS` · `Talend` · `ETL` · `Data Warehousing`
-
-**Business Intelligence & Big Data**
-
-`Power BI` · `DAX` · `Data Visualization` · `Apache Spark` · `PySpark`
-
-**Tools & Environments**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,jupyter&theme=light" alt="Development tools"/>
-</p>
-
-`Google Colab` · `Jupyter Notebook` · `Agile` · `Scrum` · `Kimball Dimensional Modeling`
+- Data collection, cleaning and preprocessing.
+- Exploratory data analysis.
+- Data interpretation and reporting.
+- Contribution to analytical activities and decision-support processes.
 
 ---
 
-## FEATURED PROJECTS
+## 🎓 EDUCATION
 
-A selection of academic and personal projects exploring artificial intelligence, data engineering, business intelligence and software development.
+**Master's Degree in Data Science and Software Development**
 
-### 01 — PRIVACHECK AI
+Higher School of Digital Economy (ESEN) — Manouba, Tunisia
+2025 – Present
 
-**Intelligent GDPR Compliance Auditing Platform**
+**Bachelor's Degree in Management Information Systems**
 
-An AI-powered platform designed to analyze privacy policies and support GDPR compliance assessment through document analysis and RAG-based information retrieval.
+Specialization: Business Intelligence
+Higher School of Digital Economy (ESEN) — Manouba, Tunisia
+2022 – 2025
 
-**Focus:** Artificial Intelligence · RAG · NLP · GDPR
-
-[Explore Repository](https://github.com/Ameni-Rattouli/PRIVACHECK-RGPD-Audit)
-
----
-
-### 02 — ENERGIX
-
-**AI Energy Assistant**
-
-A Python-based intelligent assistant that answers questions about global energy topics using a dedicated knowledge base and Retrieval-Augmented Generation (RAG).
-
-**Focus:** Python · RAG · LLMs · Energy Data
-
-[Explore Repository](https://github.com/Ameni-Rattouli/ENERGIX-AI-Assistant)
+*Graduated with Très Bien honors.*
 
 ---
 
-### 03 — ROADGUARD
+## 🛠️ TECHNICAL SKILLS
 
-**Intelligent Road Damage Detection**
+**01. Programming Languages**
 
-A computer vision application designed to classify road surface conditions into three categories: potholes, cracks and intact roads.
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+\</p>
 
-**Focus:** Python · Computer Vision · Deep Learning
+**02. Data Science & Machine Learning**
 
-[Explore Repository](https://github.com/Ameni-Rattouli/Roadguard_App)
+`Machine Learning` · `Deep Learning` · `Data Mining` · `Predictive Modeling` · `Classification` · `Clustering` · `Exploratory Data Analysis`
+
+**03. Artificial Intelligence & Generative AI**
+
+`Natural Language Processing (NLP)` · `Large Language Models (LLMs)` · `Retrieval-Augmented Generation (RAG)` · `Prompt Engineering` · `AI Agents`
+
+**04. Business Intelligence & Data Engineering**
+
+\<p>
+\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Talend-FF6D70?style=flat-square&logo=talend&logoColor=white](https://img.shields.io/badge/Talend-FF6D70?style=flat-square\&logo=talend\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)"/>
+\</p>
+
+`ETL Processes` · `Data Warehousing` · `SSIS` · `SSMS` · `Data Visualization` · `Dimensional Modeling`
+
+**05. Web & Software Development**
+
+\<p>
+\<img src="[https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)"/>
+\</p>
+
+**06. Databases**
+
+\<p>
+\<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)"/>
+\</p>
+
+**07. Big Data & Development Tools**
+
+\<p>
+\<img src="[https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square\&logo=apachespark\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square\&logo=googlecolab\&logoColor=black)"/>
+\</p>
 
 ---
 
-### 04 — SALES PERFORMANCE BUSINESS INTELLIGENCE
+## 🏅 CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
 
-**End-to-End Business Intelligence Solution**
-
-A Business Intelligence project integrating ETL processes, SQL Server data warehousing and interactive Power BI dashboards to support data analysis.
-
-**Focus:** Talend · SQL Server · ETL · Power BI
-
-[Explore Repository](https://github.com/Ameni-Rattouli/Sales-Performance-Business-Intelligence)
-
----
-
-### 05 — LOAN ELIGIBILITY SOAP WEB SERVICE
-
-**Loan Eligibility and Credit Simulation**
-
-A Java-based SOAP web service providing loan eligibility assessment, credit simulation, history and statistics through a web interface.
-
-**Focus:** Java · Spring Boot · SOAP · Thymeleaf · JUnit 5
-
-[Explore Repository](https://github.com/Ameni-Rattouli/Loan-Eligibility-SOAP-WS)
-
----
-
-## EDUCATION
-
-**Master's Degree — Data Science and Software Development**
-
-Higher School of Digital Economy (ESEN), Manouba  
-2025 – 2027
-
-**Bachelor's Degree — Business Intelligence**
-
-Higher School of Digital Economy (ESEN), Manouba  
-2022 – 2025  
-Graduated with *High Honors (Très Bien)*.
-
----
-
-## CERTIFICATIONS & CONTINUOUS LEARNING
-
-- **NVIDIA** — Building LLM Applications With Prompt Engineering
-- **Project Management Institute (PMI)** — Generative AI Overview for Project Managers
-- **Project Management Institute (PMI)** — Talking to AI: Prompt Engineering for Project Managers
+- **NVIDIA** — LLM Prompt Engineering
 - **365 Data Science** — AI Agents in Practice
+- **Project Management Institute (PMI)** — Prompt Engineering for Project Managers
 - **TYB Academy** — Generative AI & Automation
-- **Virtual University of Tunis** — Artificial Intelligence and Machine Learning Training
-- **Virtual University of Tunis** — AI Hackathon Participation
+- **Virtual University of Tunis** — Artificial Intelligence Training
+- **TensorFlow** — Convolutional Neural Networks with TensorFlow in Python
 
 ---
 
-## GITHUB ANALYTICS
+## 🌟 LEADERSHIP & EXTRACURRICULAR ACTIVITIES
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ameni-Rattouli&show_icons=true&hide_border=true&bg_color=ffffff&title_color=183B63&icon_color=3478B9&text_color=46566B&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ameni-Rattouli&layout=compact&hide_border=true&bg_color=ffffff&title_color=183B63&text_color=46566B" alt="Most used programming languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ameni-Rattouli&hide_border=true&background=FFFFFF&ring=3478B9&fire=3478B9&currStreakLabel=183B63&sideLabels=46566B&dates=718096" alt="GitHub contribution streak"/>
-</p>
+- **ESEN Ambassadors** — Logistics, Communication and Organization.
+- **ESEN Open Day** — Event organization and coordination.
+- **ESENet** — Crowd management and event support.
+- **Start-up Nation** — Participation in entrepreneurial activities.
+- **ELITE** — Student association activities.
+- **Joker** — Social Media activities.
 
 ---
 
-## LET'S CONNECT
+## 📈 GITHUB STATISTICS
 
-I'm always interested in discovering new technologies, exchanging ideas and exploring opportunities in Data Science, Artificial Intelligence and Software Development.
+\<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ameni-rattouli-168b07278/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ameni%20Rattouli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Ameni-Rattouli">
-    <img src="https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=Ameni-Rattouli&show_icons=true&hide_border=true&bg_color=ffffff&title_color=234E70&icon_color=3986B8&text_color=46566B&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Ameni-Rattouli\&show_icons=true\&hide_border=true\&bg_color=ffffff\&title_color=234E70\&icon_color=3986B8\&text_color=46566B\&rank_icon=github)" alt="GitHub statistics"/>
 
-<p align="center">
-  <i>Building knowledge. Exploring possibilities. Creating intelligent solutions.</i>
-</p>
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ameni-Rattouli&layout=compact&hide_border=true&bg_color=ffffff&title_color=234E70&text_color=46566B](https://github-readme-stats.vercel.app/api/top-langs/?username=Ameni-Rattouli\&layout=compact\&hide_border=true\&bg_color=ffffff\&title_color=234E70\&text_color=46566B)" alt="Most used languages"/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:183B63,100:4F9CCB&height=5&section=footer" width="100%" alt="Footer separator"/>
-</p>
+\<br/>
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ameni-Rattouli&bg_color=ffffff&color=234E70&line=3986B8&point=234E70&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ameni-Rattouli\&bg_color=ffffff\&color=234E70\&line=3986B8\&point=234E70\&area=true\&hide_border=true)" alt="GitHub contribution activity"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### CONTINUOUS LEARNING. INNOVATION. PROFESSIONAL GROWTH.
+
+*Turning knowledge into skills and ideas into solutions.*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:163A5F,50:286B9E,100:77B5D9&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:163A5F,50:286B9E,100:77B5D9\&height=100\&section=footer)" width="100%" alt="Footer"/>
+
+\</div>
