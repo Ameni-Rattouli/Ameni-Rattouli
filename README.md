@@ -1,270 +1,165 @@
- <div align="left">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FAF7F2,50:E9DDCF,100:D7C2AA&height=180&section=header&text=AMENI%20RATTOULI&fontSize=46&fontColor=594638&fontAlign=left&fontAlignY=40&animation=fadeIn&desc=DATA%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20DEVELOPMENT&descAlign=left&descAlignY=65&descSize=12" width="100%" alt="Ameni Rattouli"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=19&duration=2500&pause=900&color=8C715B&width=700&lines=Hi%2C+my+name+is+Ameni+Rattouli.;Data+Science+%26+Software+Development;Exploring+Artificial+Intelligence;Interested+in+Generative+AI+and+LLMs;Learning.+Creating.+Innovating." alt="Animated introduction"/>
+\<div align="center">
 
-<img src="https://img.shields.io/badge/LOCATION-TUNISIA-C8B49C?style=flat-square&labelColor=594638"/>
-<img src="https://img.shields.io/badge/FOCUS-DATA%20%26%20AI-DCCBB8?style=flat-square&labelColor=594638"/>
-<img src="https://img.shields.io/badge/MINDSET-CREATE%20%26%20INNOVATE-E8DCCB?style=flat-square&labelColor=594638"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FAF7F2,50\:E9DDCF,100\:D7C2AA&height=180&section=header&text=Ameni%20Rattouli&fontSize=42&fontColor=594638&fontAlignY=38&desc=Data%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0\:FAF7F2,50\:E9DDCF,100\:D7C2AA\&height=180\&section=header\&text=Ameni%20Rattouli\&fontSize=42\&fontColor=594638\&fontAlignY=38\&desc=Data%20Science%20%7C%20Software%20Development\&descAlignY=60\&descSize=16)" width="100%" />
 
-</div>
+\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=3000&pause=1000&color=80664F&center=true&vCenter=true&width=650&lines=Data+Science+%26+Software+Development;Exploring+Artificial+Intelligence;Turning+Data+into+Meaningful+Insights](https://readme-typing-svg.demolab.com?font=Georgia\&weight=500\&size=20\&duration=3000\&pause=1000\&color=80664F\&center=true\&vCenter=true\&width=650\&lines=Data+Science+%26+Software+Development;Exploring+Artificial+Intelligence;Turning+Data+into+Meaningful+Insights)" alt="Typing SVG" />
 
----
+\<br/>
 
-<table>
-<tr>
-<td width="16%" align="center" valign="middle">
+\<img src="[https://img.shields.io/badge/Data%20Science-E9DDCF?style=for-the-badge&logo=databricks&logoColor=594638](https://img.shields.io/badge/Data%20Science-E9DDCF?style=for-the-badge\&logo=databricks\&logoColor=594638)" />
+\<img src="[https://img.shields.io/badge/Artificial%20Intelligence-D7C2AA?style=for-the-badge&logo=openai&logoColor=594638](https://img.shields.io/badge/Artificial%20Intelligence-D7C2AA?style=for-the-badge\&logo=openai\&logoColor=594638)" />
+\<img src="[https://img.shields.io/badge/Software%20Development-FAF7F2?style=for-the-badge&logo=visualstudiocode&logoColor=594638](https://img.shields.io/badge/Software%20Development-FAF7F2?style=for-the-badge\&logo=visualstudiocode\&logoColor=594638)" />
 
-# 👩🏻‍💻
-
-<sub>Hi there!</sub>
-
-</td>
-<td width="84%" valign="middle">
-
-<h2>01 — ABOUT ME</h2>
-
-### Hi! I'm Ameni Rattouli.
-
-🎓 Master's student in **Data Science and Software Development** at ESEN, Tunisia.
-
-I am passionate about Artificial Intelligence, Data Science and software development.
-
-I enjoy discovering new technologies, solving problems and transforming ideas into useful digital solutions.
-
-**Areas of interest**
-
-- Artificial Intelligence & Machine Learning
-- Generative AI & Large Language Models
-- Retrieval-Augmented Generation (RAG)
-- Natural Language Processing
-- Intelligent AI Agents
-- Data Science & Business Intelligence
-
-*Curious mind. Continuous learner. Future innovator.*
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-## 02 — MY EDUCATION JOURNEY
+## 01 — ABOUT ME
 
-<table>
-<tr>
-<td width="9%" align="center" valign="top">
+\<div align="left">
 
-<font color="#A88F78">●</font>
+👩🏻‍💻 Hi! I'm **Ameni Rattouli**, a Master's student in **Data Science and Software Development** at ESEN, Tunisia.
 
-<sub>│</sub>
+I hold a Bachelor's degree in Management Information Systems, specializing in Business Intelligence, with *Très Bien* honors.
 
-<font color="#A88F78">●</font>
+I'm interested in Data Science, Artificial Intelligence, Machine Learning, Natural Language Processing, and modern software development.
 
-<sub>│</sub>
+I enjoy learning new technologies, exploring innovative ideas, and developing solutions that transform data into meaningful insights.
 
-<font color="#A88F78">●</font>
+\</div>
 
-</td>
-<td valign="top">
+---
 
-<sub>FIRST STEP · 2022 — 2025</sub>
+## 02 — EDUCATION
 
-### Bachelor's Degree
+\<table> \<tr> \<td width="45" align="center" valign="top"> \<br/> 🔵 \<br/> │ \<br/> 🔵 \<br/> │ \<br/> ⚪ \</td> \<td valign="top">
 
-**Management Information Systems**
+**Bachelor's Degree in Management Information Systems**
+*Business Intelligence — ESEN, Tunisia*
 
-Specialization: Business Intelligence
+2022 – 2025
 
-École Supérieure d'Économie Numérique (ESEN)
+Graduated with *Très Bien* honors.
 
-🏅 Graduated with Très Bien
+\<br/>
 
-<br/>
+**Master's Degree in Data Science and Software Development**
+*ESEN, Tunisia*
 
-<sub>SECOND STEP · 2025 — PRESENT</sub>
+2025 – Present
 
-### Master's Degree
+Developing knowledge in Data Science, Artificial Intelligence, and software engineering.
 
-**Data Science & Software Development**
+\<br/>
 
-École Supérieure d'Économie Numérique (ESEN)
+**Future Vision**
 
-🎓 Expanding my knowledge in data science and intelligent technologies
+Continuously learning, strengthening my technical skills, and contributing to innovative projects in Data Science and Artificial Intelligence.
 
-<br/>
-
-<sub>NEXT CHAPTER · THE FUTURE</sub>
-
-### Future Vision
-
-**Artificial Intelligence · Innovation · Growth**
-
-Exploring emerging technologies, strengthening my skills and creating meaningful solutions.
-
-✨ Always learning. Always moving forward.
-
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
 ## 03 — TECHNICAL SKILLS
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<div align="center">
 
-### 01. Programming Languages
+**Programming Languages & Development**
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=light" alt="Programming languages"/>
+\<img src="[https://skillicons.dev/icons?i=python,java,js,angular,fastapi,django](https://skillicons.dev/icons?i=python,java,js,angular,fastapi,django)" />
 
-### 02. AI & Machine Learning
+\<br/>\<br/>
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch&theme=light" alt="AI technologies"/>
+**Databases & Data Engineering**
 
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Computer Vision
-- Generative AI
-- LLMs & RAG
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite)" />
 
-</td>
-<td width="50%" valign="top">
+\<br/>\<br/>
 
-### 03. Data & Databases
+**Data Science & Artificial Intelligence**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=light" alt="Databases"/>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)" />
 
-- SQL Server
-- Talend & SSIS
-- Power BI
-- ETL & Data Warehousing
-- Apache Spark
+\<br/>\<br/>
 
-### 04. Frameworks & Tools
+**Tools & Technologies**
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,angular,streamlit,git,github,vscode,docker&theme=light" alt="Frameworks and tools"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,vscode](https://skillicons.dev/icons?i=git,github,docker,vscode)" />
 
-</td>
-</tr>
-</table>
+\</div>
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/Power%20BI-D7C2AA?style=flat-square&logo=powerbi&logoColor=594638](https://img.shields.io/badge/Power%20BI-D7C2AA?style=flat-square\&logo=powerbi\&logoColor=594638)" />
+\<img src="[https://img.shields.io/badge/Talend-E9DDCF?style=flat-square&logo=talend&logoColor=594638](https://img.shields.io/badge/Talend-E9DDCF?style=flat-square\&logo=talend\&logoColor=594638)" />
+\<img src="[https://img.shields.io/badge/SQL%20Server-FAF7F2?style=flat-square&logo=microsoftsqlserver&logoColor=594638](https://img.shields.io/badge/SQL%20Server-FAF7F2?style=flat-square\&logo=microsoftsqlserver\&logoColor=594638)" />
+\<img src="[https://img.shields.io/badge/Streamlit-D7C2AA?style=flat-square&logo=streamlit&logoColor=594638](https://img.shields.io/badge/Streamlit-D7C2AA?style=flat-square\&logo=streamlit\&logoColor=594638)" />
+
+\</div>
 
 ---
 
-## 04 — CURRENTLY EXPLORING
+## 04 — CERTIFICATIONS
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### ✦ Generative AI
+**Artificial Intelligence & LLMs**
 
-Exploring the capabilities and applications of Large Language Models.
+- NVIDIA — LLM Prompt Engineering
+- 365 Data Science — AI Agents in Practice
+- PMI — Prompt Engineering for Project Managers
+- TYB — GenAI Automation
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-### ✦ Advanced RAG
+**Machine Learning & Deep Learning**
 
-Discovering retrieval strategies and knowledge-grounded AI systems.
+- Convolutional Neural Networks with TensorFlow in Python
+- UVT — Artificial Intelligence
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ✦ AI Agents
-
-Learning about agentic systems and intelligent workflows.
-
-</td>
-<td width="50%" valign="top">
-
-### ✦ Innovation
-
-Experimenting with emerging technologies and new ideas.
-
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 05 — CERTIFICATIONS & CONTINUOUS LEARNING
+## 05 — LET'S CONNECT
 
-<table>
-<tr>
-<td width="30%">**NVIDIA**</td>
-<td>LLM Prompt Engineering</td>
-</tr>
-<tr>
-<td>**365 Data Science**</td>
-<td>AI Agents in Practice</td>
-</tr>
-<tr>
-<td>**TensorFlow**</td>
-<td>Convolutional Neural Networks in Python</td>
-</tr>
-<tr>
-<td>**PMI**</td>
-<td>Prompt Engineering for Project Managers</td>
-</tr>
-<tr>
-<td>**TYB**</td>
-<td>Generative AI Automation</td>
-</tr>
-<tr>
-<td>**UVT**</td>
-<td>Artificial Intelligence</td>
-</tr>
-</table>
+\<div align="center">
 
----
+\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=3000&pause=1000&color=80664F&center=true&vCenter=true&width=500&lines=Let](https://readme-typing-svg.demolab.com?font=Georgia\&weight=500\&size=20\&duration=3000\&pause=1000\&color=80664F\&center=true\&vCenter=true\&width=500\&lines=Let)'s+exchange+ideas!;Feel+free+to+reach+out." alt="Contact typing animation" />
 
-## 06 — LET'S CONNECT
+\<br/>
 
-<div align="center">
+\<table>
+\<tr>
+\<td align="center" width="500">
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=21&duration=2600&pause=900&color=80664F&center=true&vCenter=true&width=650&lines=Let's+connect+and+share+ideas!;Let's+learn+and+grow+together.;Thanks+for+visiting+my+profile!" alt="Animated contact message"/>
+**Email**
 
-<table>
-<tr>
-<td align="center" width="600">
+✉️ [ameniratouli33@gmail.com](mailto\:ameniratouli33@gmail.com)
 
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+\</td>
+\</tr>
+\</table>
 
-### 🤎 GET IN TOUCH
+\<br/>
 
-📧 **Email**
+\<a href="[https://www.linkedin.com/in/ameni-rattouli-168b07278/](https://www.linkedin.com/in/ameni-rattouli-168b07278/)" target="\_blank">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
 
-**ameniratouli33@gmail.com**
+\</div>
 
-<br/>
+\<div align="center">
 
-💻 **GitHub**
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:D7C2AA,50\:E9DDCF,100\:FAF7F2&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:D7C2AA,50\:E9DDCF,100\:FAF7F2\&height=100\&section=footer)" width="100%" />
 
-[Ameni-Rattouli](https://github.com/Ameni-Rattouli)
-
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="left">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D7C2AA,50:E9DDCF,100:FAF7F2&height=110&section=footer" width="100%" alt="Beige footer"/>
-
-**Thank you for visiting my profile! 🤎**
-
-*Dream · Learn · Create · Innovate*
-
-</div>
+\</div>
