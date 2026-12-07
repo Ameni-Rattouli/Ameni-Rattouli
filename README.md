@@ -15,7 +15,7 @@
 
 Higher School of Digital Economy (ESEN) · Manouba, Tunisia
 
-I hold a Bachelor's degree in **Management Information Systems, specializing in Business Intelligence**, graduated with *Très Bien* honors.
+I hold a Bachelor's degree in **Business Computing, specializing in Business Intelligence**, graduated with *Très Bien* honors.
 
 My academic background and professional experiences have allowed me to develop knowledge in data analysis, business intelligence, data engineering, machine learning and software development.
 
